@@ -1,150 +1,1123 @@
-<!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pallavi Sharma, RDN (v6 Jade) — Clinical Gut Health &amp; Everyday Nutrition</title>
-<script>document.documentElement.className+=' js'</script>
-<script src="https://cdn.tailwindcss.com"></script>
-<script>tailwind.config={theme:{extend:{colors:{jade:{DEFAULT:'#00874A',deep:'#0A3D27',tint:'#E6F2EA',line:'#CFE3D6',ink:'#13241B',mute:'#4B5E54'},saffron:'#F0B43C',butter:'#FFF3D6',paper:'#FBFCF9'},fontFamily:{serif:['"Young Serif"','Georgia','serif'],sans:['"Hanken Grotesk"','system-ui','sans-serif']}}}}</script>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
-<style>
-.material-symbols-outlined{font-size:22px;line-height:1;display:inline-block;width:1em;height:1em;overflow:hidden;white-space:nowrap;vertical-align:middle}
-html{scroll-behavior:smooth;scroll-padding-top:6rem} @media (min-width:1024px){html{font-size:90%}} body{overflow-x:hidden} :focus-visible{outline:2px solid #F0B43C;outline-offset:3px}
-.rise{opacity:0;animation:rise .8s cubic-bezier(.2,0,0,1) forwards;animation-delay:var(--d,0s)}
-@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-.js .rv{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,0,0,1);transition-delay:var(--d,0s)}
-.js .rv.in{opacity:1;transform:none}
-.float{animation:float 7s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-10px) rotate(var(--r,0deg))}}
-.nudge{animation:nudge 2.4s ease-in-out infinite}
-@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
-a,button,summary{transition-property:background-color,color,border-color,transform,opacity,box-shadow;transition-duration:.25s}
-.lift:hover{transform:translateY(-2px)}
-#nav[data-s] .bar{background:rgba(255,255,255,.97);box-shadow:0 10px 30px -12px rgba(10,61,39,.45)}
-details[open] .ans{animation:rise .45s cubic-bezier(.2,0,0,1)} details[open] .pl{transform:rotate(45deg)} summary::-webkit-details-marker{display:none}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.rise,.rv,.float,.nudge,[class*=animate-]{opacity:1!important;transform:none!important;animation:none!important}}
-</style></head>
-<body class="bg-paper text-jade-ink font-sans antialiased">
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pallavi Sharma, RDN — Clinical Gut Health &amp; Metabolic Nutrition</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'jade': '#00874A',
+        'deep-jade': '#0A3D27',
+        'jade-tint': '#E6F2EA',
+        'jade-line': '#CFE3D6',
+        'ink': '#13241B',
+        'muted': '#4B5E54',
+        'saffron': '#F0B43C',
+        'paper': '#FBFCF9',
+        'white': '#FFFFFF',
+        'light-primary': '#00874A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E6F2EA',
+        'light-on-primary-container': '#0A3D27',
+        'light-secondary': '#8A5D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F0B43C',
+        'light-on-secondary-container': '#13241B',
+        'light-background': '#FBFCF9',
+        'light-on-background': '#13241B',
+        'light-surface': '#FBFCF9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#E6F2EA',
+        'light-surface-container': '#DCECE2',
+        'light-on-surface': '#13241B',
+        'light-on-surface-variant': '#4B5E54',
+        'light-outline': '#4B5E54',
+        'light-outline-variant': '#CFE3D6',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '72px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Young Serif"', 'sans-serif'],
+        'headline': ['"Young Serif"', 'sans-serif'],
+        'title': ['"Hanken Grotesk"', 'sans-serif'],
+        'body': ['"Hanken Grotesk"', 'sans-serif'],
+        'label': ['"Hanken Grotesk"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '55px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '35px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['38px', { lineHeight: '41px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '31px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['22px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=Young+Serif&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
 
-<header id="nav" class="fixed top-3 sm:top-4 inset-x-0 z-50 px-3 sm:px-6">
-  <div class="bar max-w-[1100px] mx-auto flex items-center justify-between gap-3 h-14 sm:h-14 pl-5 pr-2 rounded-full bg-white/85 backdrop-blur-md border border-jade-line shadow-[0_6px_24px_-14px_rgba(10,61,39,.4)] transition-all duration-300">
-    <a href="#top" class="flex items-center gap-2.5 font-serif text-lg sm:text-xl text-jade-deep"><span class="grid place-items-center w-8 h-8 rounded-full bg-jade text-white"><span class="material-symbols-outlined !text-[18px]" style="font-variation-settings:'FILL' 1">eco</span></span>Pallavi Sharma</a>
-    <nav aria-label="Primary" class="hidden lg:flex gap-8 text-[15px] font-medium text-jade-deep"><a href="#approach" class="relative py-1 after:absolute after:left-0 after:-bottom-0.5 after:h-0.5 after:w-0 after:bg-saffron after:transition-all after:duration-300 hover:after:w-full">Approach</a><a href="#specialties" class="relative py-1 after:absolute after:left-0 after:-bottom-0.5 after:h-0.5 after:w-0 after:bg-saffron after:transition-all after:duration-300 hover:after:w-full">Specialties</a><a href="#services" class="relative py-1 after:absolute after:left-0 after:-bottom-0.5 after:h-0.5 after:w-0 after:bg-saffron after:transition-all after:duration-300 hover:after:w-full">Services</a><a href="#stories" class="relative py-1 after:absolute after:left-0 after:-bottom-0.5 after:h-0.5 after:w-0 after:bg-saffron after:transition-all after:duration-300 hover:after:w-full">Stories</a><a href="#faq" class="relative py-1 after:absolute after:left-0 after:-bottom-0.5 after:h-0.5 after:w-0 after:bg-saffron after:transition-all after:duration-300 hover:after:w-full">FAQ</a></nav>
-    <div class="flex items-center gap-2">
-      <a href="#book" class="lift hidden sm:inline-flex rounded-full bg-jade text-white px-5 py-2.5 text-[15px] font-semibold hover:bg-jade-deep">Book a call</a>
-      <button id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu" class="lg:hidden grid place-items-center w-11 h-11 rounded-full bg-jade-tint text-jade-deep"><span id="menuIcon" class="material-symbols-outlined">menu</span></button>
-    </div>
-  </div>
-  <nav id="menu" aria-label="Mobile" class="hidden lg:hidden max-w-[1100px] mx-auto mt-2 rounded-3xl bg-white border border-jade-line shadow-xl p-3 text-lg font-medium text-jade-deep"><a href="#approach" class="block rounded-xl px-4 py-3 hover:bg-jade-tint">Approach</a><a href="#specialties" class="block rounded-xl px-4 py-3 hover:bg-jade-tint">Specialties</a><a href="#services" class="block rounded-xl px-4 py-3 hover:bg-jade-tint">Services</a><a href="#stories" class="block rounded-xl px-4 py-3 hover:bg-jade-tint">Stories</a><a href="#faq" class="block rounded-xl px-4 py-3 hover:bg-jade-tint">FAQ</a><a href="#meal-guide" class="block rounded-xl px-4 py-3 hover:bg-jade-tint">Free meal guide</a><a href="#book" class="mt-2 flex justify-center rounded-full bg-jade text-white py-3.5 font-semibold sm:hidden">Book a call</a></nav>
-</header>
+    /* Signature Saffron Underline on Nav Links */
+    .nav-link {
+      position: relative;
+    }
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 2px;
+      background-color: #F0B43C;
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 220ms ease-out;
+    }
+    .nav-link:hover::after,
+    .nav-link:focus-visible::after {
+      transform: scaleX(1);
+    }
 
-<div id="top" class="relative overflow-hidden bg-jade text-white"><div class="hidden xl:block pointer-events-none text-white/30" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 64" class="float absolute left-[1%] 2xl:left-[3%] top-[22%] w-10 2xl:w-14" style="--r:-12deg"><circle cx="32" cy="32" r="28"/><circle cx="32" cy="32" r="21"/><path d="M32 11V53M11 32H53M17 17L47 47M47 17L17 47"/></svg><svg fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 64" class="float absolute left-[1.5%] 2xl:left-[4%] top-[64%] w-10 2xl:w-14" style="--r:8deg"><path d="M32 60V30M32 34C32 20 20 14 8 16C8 30 18 36 32 34ZM32 28C32 16 42 8 56 10C56 24 46 32 32 28Z"/></svg><svg fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 64" class="float absolute right-[1%] 2xl:right-[3%] top-[18%] w-10 2xl:w-14" style="--r:10deg"><path d="M32 18C20 8 6 18 8 36C10 52 22 60 32 54C42 60 54 52 56 36C58 18 44 8 32 18ZM32 18C32 12 34 6 40 4"/></svg><svg fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 64" class="float absolute right-[1.5%] 2xl:right-[4%] top-[68%] w-10 2xl:w-14" style="--r:-8deg"><path d="M6 34H18L25 18L34 50L42 28L47 34H58"/></svg></div>
-  <section class="max-w-[1200px] mx-auto px-6 lg:px-10 pt-24 lg:pt-28">
-    <div class="grid lg:grid-cols-12 gap-12 items-center">
-      <div class="lg:col-span-7">
-        <p style="--d:.05s" class="rise inline-flex items-center gap-2 text-[15px] font-medium"><span class="w-2 h-2 rounded-full bg-saffron"></span>Now accepting 1:1 clients</p>
-        <h1 style="--d:.15s" class="rise font-serif text-[40px] sm:text-6xl lg:text-[54px] leading-[1.04] tracking-[-0.01em] mt-6 text-balance">Gut-friendly nutrition that fits your week, not a spreadsheet.</h1>
-        <p style="--d:.25s" class="rise text-lg leading-relaxed max-w-[32rem] mt-6">Evidence-led 1:1 nutrition counseling for calmer digestion, steady energy, and sustainable weight, built around real meals and your actual routine.</p>
-        <div style="--d:.35s" class="rise flex flex-wrap items-center gap-x-6 gap-y-4 mt-9">
-          <a id="book" href="#book" class="lift inline-flex items-center justify-center gap-2 rounded-full bg-white text-jade-deep px-7 py-3.5 font-semibold hover:bg-jade-tint w-full sm:w-auto"><span class="material-symbols-outlined ">calendar_today</span>Book a discovery call</a>
-          <a href="#services" class="lift w-full sm:w-auto justify-center inline-flex rounded-full border border-white px-6 py-3 font-semibold hover:bg-white/10">Explore services</a>
+    /* Saffron Heading Underline Accent */
+    .saffron-heading-line::after {
+      content: "";
+      display: block;
+      width: 28px;
+      height: 2px;
+      background-color: #F0B43C;
+      margin-top: 6px;
+      border-radius: 9999px;
+    }
+
+    /* Motion Annotations & Keyframes */
+    @keyframes fadeUpLoad {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes doodleDrift {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-8px) rotate(3deg); }
+    }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .hero-stagger-1 { animation: fadeUpLoad 500ms cubic-bezier(0.2, 0, 0, 1) 40ms both; }
+    .hero-stagger-2 { animation: fadeUpLoad 500ms cubic-bezier(0.2, 0, 0, 1) 140ms both; }
+    .hero-stagger-3 { animation: fadeUpLoad 500ms cubic-bezier(0.2, 0, 0, 1) 240ms both; }
+    .hero-stagger-4 { animation: fadeUpLoad 500ms cubic-bezier(0.2, 0, 0, 1) 340ms both; }
+
+    .doodle-drift { animation: doodleDrift 7s ease-in-out infinite; }
+    .doodle-drift-alt { animation: doodleDrift 9s ease-in-out 1.5s infinite reverse; }
+    .spin-slow { animation: spinSlow 28s linear infinite; }
+
+    .reveal-section {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 500ms cubic-bezier(0.2, 0, 0, 1), transform 500ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    .js-reveal-ready .reveal-section {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    .js-reveal-ready .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* FAQ Accordion Smooth Slide-Down */
+    .faq-answer {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 420ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .faq-item[data-open="true"] .faq-answer {
+      grid-template-rows: 1fr;
+    }
+    .faq-answer-inner {
+      overflow: hidden;
+      min-height: 0;
+    }
+    .faq-answer-inner > p {
+      opacity: 0;
+      transform: translateY(-6px);
+      transition: opacity 300ms ease-out, transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .faq-item[data-open="true"] .faq-answer-inner > p {
+      opacity: 1;
+      transform: translateY(0);
+      transition-delay: 80ms;
+    }
+    .faq-plus {
+      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Navbar Scrolled Shadow & Sticky Anchor Offset */
+    :root {
+      --nav-offset: 92px;
+    }
+    section[id]:not(#hero):not(#services),
+    footer[id] {
+      scroll-margin-top: var(--nav-offset);
+    }
+    #services {
+      scroll-margin-top: calc(var(--nav-offset) - 32px);
+    }
+    #site-navbar.is-scrolled {
+      box-shadow: 0 10px 30px -10px rgba(10, 61, 39, 0.16);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-stagger-1, .hero-stagger-2, .hero-stagger-3, .hero-stagger-4,
+      .doodle-drift, .doodle-drift-alt, .spin-slow {
+        animation: none !important;
+      }
+      .reveal-section, .faq-answer, .faq-plus, .nav-link::after {
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-paper text-ink font-body antialiased overflow-x-hidden selection:bg-saffron selection:text-ink">
+  <div class="min-h-[1024px] flex flex-col bg-paper overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Floating White Pill Navbar -->
+    <header id="site-navbar" class="fixed top-4 left-1/2 -translate-x-1/2 w-[calc(100%-32px)] max-w-[1100px] z-50 rounded-full bg-white/90 backdrop-blur-md border border-jade-line shadow-sm transition-shadow duration-state-change">
+      <div class="px-gutter-md lg:px-gutter-lg py-2.5 flex items-center justify-between gap-gutter-md">
+        <a href="#hero" class="inline-flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jade rounded-full">
+          <span class="w-9 h-9 rounded-full bg-jade text-white inline-flex items-center justify-center shrink-0" aria-hidden="true">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;">eco</span>
+          </span>
+          <span class="font-headline text-headline-sm text-ink tracking-tight" data-design-text-token="headline-sm">Pallavi Sharma</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#approach" class="nav-link font-label text-label-lg text-ink hover:text-deep-jade transition-colors duration-state-change" data-design-text-token="label-lg">Approach</a>
+          <a href="#specialties" class="nav-link font-label text-label-lg text-ink hover:text-deep-jade transition-colors duration-state-change" data-design-text-token="label-lg">Specialties</a>
+          <a href="#services" class="nav-link font-label text-label-lg text-ink hover:text-deep-jade transition-colors duration-state-change" data-design-text-token="label-lg">Services</a>
+          <a href="#stories" class="nav-link font-label text-label-lg text-ink hover:text-deep-jade transition-colors duration-state-change" data-design-text-token="label-lg">Stories</a>
+          <a href="#faq" class="nav-link font-label text-label-lg text-ink hover:text-deep-jade transition-colors duration-state-change" data-design-text-token="label-lg">FAQ</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="#footer-cta" class="hidden md:inline-flex items-center justify-center px-gutter-lg py-2.5 rounded-full bg-jade text-white font-label text-label-lg hover:bg-deep-jade transition-colors duration-state-change" data-design-text-token="label-lg">
+            Book a call
+          </a>
+
+          <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu-panel" aria-label="Toggle navigation menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-jade-tint text-deep-jade hover:bg-jade-line transition-colors duration-state-change">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
         </div>
       </div>
-      <div style="--d:.3s" class="rise lg:col-span-5 relative w-full max-w-[400px] mx-auto lg:ml-auto">
-        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=80" alt="Fresh grain bowl with greens, roasted vegetables and avocado" onerror="this.alt=''" class="bg-jade-deep/30 w-full h-[380px] sm:h-[440px] lg:h-[450px] object-cover rounded-t-[999px] rounded-b-2xl">
-        <a href="#meal-guide" class="lg:absolute lg:-left-8 bottom-14 mt-4 lg:mt-0 -rotate-3 flex items-center gap-3 bg-saffron text-jade-ink rounded-2xl p-3 pr-5 shadow-lg hover:rotate-0 transition-transform duration-300 max-w-[300px]">
-          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPThKFYv5AZHEruw4DzmRULKceu79PGIat84EEz59NFfkkiDzrUfPgP7K24y08ol35H6FcHgeZnUU_FZVQS7VC4qKCPWjynObsZPw63Xs5qBYbwtIdUFX27POgqzBnWVw_PptFBNbq_VVolQdPgicnuTPNzLJYC60omLqUP1jcDwfXxIpCeS5yaM9mTE6kutJYDj2V76VrzONSOnJBCs8JhbS3y2I7S6T7wR-sre0bzSrd_1yO" alt="Grain bowl with roasted vegetables" onerror="this.alt=''" class="w-16 h-16 rounded-full object-cover shrink-0"><span class="leading-tight"><b class="block font-serif text-[17px] font-normal">Free 7-day meal guide</b><span class="text-sm">18 anti-bloat recipes</span></span><span class="material-symbols-outlined nudge">arrow_forward</span></a>
-        <p class="text-sm mt-4 text-center lg:text-right">Pallavi Sharma, MS, RDN &middot; Clinical gut health &amp; weight care</p>
-      </div>
-    </div>
-    <ul class="grid sm:grid-cols-3 gap-4 border-t border-white/30 mt-8 py-5 text-[15px]">
-      <li class="flex items-center gap-3"><span class="material-symbols-outlined ">verified_user</span>Board-certified clinical care (RDN, LDN)</li><li class="flex items-center gap-3"><span class="material-symbols-outlined ">videocam</span>1:1 virtual &amp; local consultations</li><li class="flex items-center gap-3"><span class="material-symbols-outlined ">receipt_long</span>HSA/FSA &amp; superbill ready</li>
-    </ul>
-  </section>
-  <div class="bg-jade" aria-hidden="true"><svg viewBox="0 0 1440 56" preserveAspectRatio="none" class="block w-full h-8 md:h-14"><path fill="#FBFCF9" d="M0 28C240 0 480 0 720 28S1200 56 1440 28V56H0Z"/></svg></div>
-</div>
 
-<main>
-<section id="approach" class="relative py-14 lg:py-20">
-  <div class="hidden lg:block pointer-events-none text-jade/25" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 64" class="float absolute right-[3%] top-8 w-10 2xl:w-14" style="--r:10deg"><path d="M32 60V30M32 34C32 20 20 14 8 16C8 30 18 36 32 34ZM32 28C32 16 42 8 56 10C56 24 46 32 32 28Z"/></svg></div>
-  <div class="max-w-[1200px] mx-auto px-6 lg:px-10 grid lg:grid-cols-12 gap-12 lg:gap-12 items-center">
-    <div class="rv lg:col-span-5 relative w-full max-w-[400px] mx-auto lg:mx-0">
-      <img src="https://lh3.googleusercontent.com/aida/ALJJyrD7euG8ax6F4uNOZpeaCNkfPRxXhjC2KmZ0TAtPF3Hwqt3WKPmKMTPcYgH_IN8EciGixX2UT6nsrC96t_SJNSSg_Q37JoGHFiP6Pg6evMm-ReMVklqTOXi0RUA4N6FKdp4F3PenjXh9YaczqjYgwYbfFiD_3Vip4vqKpAcUuoXYqnSLOv5G_y0pgj8bMwg-WhFpi0-AZWOjIziUgZ2qYWWvDKkPsmx4jyX_tfWKzVsewjVC7CktIGUUZA" alt="Pallavi Sharma preparing fresh greens in her kitchen" onerror="this.alt=''" class="bg-jade-tint w-full aspect-[10/11] object-cover object-[68%_15%] rounded-t-2xl rounded-b-[999px]">
-      <div class="absolute -bottom-3 right-2 sm:-right-4 -rotate-3 hover:rotate-0 transition-transform duration-300 bg-saffron text-jade-ink rounded-2xl px-5 py-3 shadow-lg"><b class="block font-serif text-2xl font-normal">4.9 / 5</b><span class="text-sm">across 120+ 1:1 plans</span></div>
-    </div>
-    <div class="lg:col-span-7">
-      <div class="mb-8 lg:mb-10 max-w-2xl"><h2 class="rv font-serif text-4xl lg:text-[2.75rem] leading-[1.08] text-balance">A holistic, root-cause approach.</h2><p class="rv text-jade-mute text-lg mt-4">Rigorous clinical expertise with compassionate, individualized care, so results last beyond the first few weeks.</p></div>
-      <ul class="grid sm:grid-cols-2 gap-x-8 gap-y-6"><li class="rv group flex gap-4"><span class="grid place-items-center shrink-0 w-12 h-12 rounded-full bg-jade-tint text-jade group-hover:bg-jade group-hover:text-white group-hover:-rotate-6 transition-all duration-300"><span class="material-symbols-outlined ">troubleshoot</span></span><span><b class="block text-lg leading-snug">Comprehensive root-cause analysis</b><span class="block text-jade-mute mt-1">We look past the symptom to labs, routine, stress, sleep, and food history.</span></span></li><li class="rv group flex gap-4"><span class="grid place-items-center shrink-0 w-12 h-12 rounded-full bg-jade-tint text-jade group-hover:bg-jade group-hover:text-white group-hover:-rotate-6 transition-all duration-300"><span class="material-symbols-outlined ">science</span></span><span><b class="block text-lg leading-snug">Science-backed protocols</b><span class="block text-jade-mute mt-1">Every recommendation rests on current clinical evidence, not trends.</span></span></li><li class="rv group flex gap-4"><span class="grid place-items-center shrink-0 w-12 h-12 rounded-full bg-jade-tint text-jade group-hover:bg-jade group-hover:text-white group-hover:-rotate-6 transition-all duration-300"><span class="material-symbols-outlined ">forum</span></span><span><b class="block text-lg leading-snug">Continuous guidance and support</b><span class="block text-jade-mute mt-1">Check-ins between sessions keep the plan working in real life.</span></span></li><li class="rv group flex gap-4"><span class="grid place-items-center shrink-0 w-12 h-12 rounded-full bg-jade-tint text-jade group-hover:bg-jade group-hover:text-white group-hover:-rotate-6 transition-all duration-300"><span class="material-symbols-outlined ">repeat</span></span><span><b class="block text-lg leading-snug">Long-term habit building</b><span class="block text-jade-mute mt-1">Small, repeatable changes that still hold up on a busy week.</span></span></li></ul>
-    </div>
+      <!-- Mobile Dropdown Panel -->
+      <div id="mobile-menu-panel" hidden class="md:hidden absolute top-full left-0 right-0 mt-2 rounded-lg bg-white border border-jade-line shadow-md p-gutter-lg flex flex-col gap-gutter-md">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-sm">
+          <a href="#approach" class="mobile-nav-link py-2 font-label text-label-lg text-ink hover:text-jade border-b border-jade-line" data-design-text-token="label-lg">Approach</a>
+          <a href="#specialties" class="mobile-nav-link py-2 font-label text-label-lg text-ink hover:text-jade border-b border-jade-line" data-design-text-token="label-lg">Specialties</a>
+          <a href="#services" class="mobile-nav-link py-2 font-label text-label-lg text-ink hover:text-jade border-b border-jade-line" data-design-text-token="label-lg">Services</a>
+          <a href="#stories" class="mobile-nav-link py-2 font-label text-label-lg text-ink hover:text-jade border-b border-jade-line" data-design-text-token="label-lg">Stories</a>
+          <a href="#faq" class="mobile-nav-link py-2 font-label text-label-lg text-ink hover:text-jade border-b border-jade-line" data-design-text-token="label-lg">FAQ</a>
+          <a href="#meal-guide" class="mobile-nav-link py-2 font-label text-label-lg text-jade hover:text-deep-jade" data-design-text-token="label-lg">Free meal guide</a>
+        </nav>
+        <a href="#footer-cta" class="mobile-nav-link w-full inline-flex items-center justify-center px-gutter-lg py-3 rounded-full bg-jade text-white font-label text-label-lg hover:bg-deep-jade transition-colors duration-state-change" data-design-text-token="label-lg">
+          Book a call
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. HERO SECTION (Jade #00874A, white text) -->
+      <section id="hero" class="relative bg-jade text-white pt-24 pb-16 lg:pt-32 lg:pb-28 overflow-hidden">
+
+        <!-- Faint Thin-Line Food & Health Doodles (Desktop Edges Only) -->
+        <svg class="hidden lg:block pointer-events-none absolute top-28 left-6 w-20 h-20 text-white opacity-15 doodle-drift" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <circle cx="32" cy="32" r="22"></circle>
+          <path d="M32 10v44M10 32h44M16.5 16.5l31 31M47.5 16.5l-31 31"></path>
+        </svg>
+        <svg class="hidden lg:block pointer-events-none absolute bottom-28 left-8 w-20 h-20 text-white opacity-15 doodle-drift-alt" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M8 34h10l6-14 8 26 6-16 5 4h13"></path>
+        </svg>
+        <svg class="hidden lg:block pointer-events-none absolute top-28 right-8 w-20 h-20 text-white opacity-15 doodle-drift" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M32 18c-8-4-18 2-18 14 0 12 8 22 18 20 10 2 18-8 18-20 0-12-10-18-18-14z"></path>
+          <path d="M32 18c0-6 4-10 8-10"></path>
+        </svg>
+        <svg class="hidden lg:block pointer-events-none absolute bottom-24 right-8 w-24 h-24 text-white opacity-15 doodle-drift-alt" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M32 54V24"></path>
+          <path d="M32 32c-10 0-16-8-16-18 10 0 16 8 16 18z"></path>
+          <path d="M32 26c10 0 16-8 16-18-10 0-16 8-16 18z"></path>
+        </svg>
+
+        <div class="max-w-[1200px] mx-auto px-gutter-lg lg:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+            <!-- Left Column: Hero Copy & CTAs -->
+            <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+              <div class="hero-stagger-1 inline-flex items-center gap-gutter-sm px-3.5 py-1.5 rounded-full bg-deep-jade/50 border border-white/15">
+                <span class="w-2 h-2 rounded-full bg-saffron shrink-0" aria-hidden="true"></span>
+                <span class="font-label text-label-sm text-white" data-design-text-token="label-sm">Now accepting 1:1 clients</span>
+              </div>
+
+              <h1 class="hero-stagger-2 font-headline text-display-lg-mobile lg:text-display-lg text-white text-balance" data-design-text-token="display-lg">
+                Gut-friendly nutrition that fits your week, not a spreadsheet.
+              </h1>
+
+              <p class="hero-stagger-3 font-body text-body-lg text-white max-w-prose text-pretty" data-design-text-token="body-lg">
+                Evidence-led 1:1 nutrition counseling for calmer digestion, steady energy, and sustainable weight, built around real meals and your actual routine.
+              </p>
+
+              <div class="hero-stagger-4 w-full sm:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-md pt-gutter-xs">
+                <a href="#footer-cta" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-white text-deep-jade font-label text-label-lg hover:bg-jade-tint transition-colors duration-state-change" data-design-text-token="label-lg">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_today</span>
+                  <span>Book a discovery call</span>
+                </a>
+                <a href="#services" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full border border-white/40 text-white font-label text-label-lg hover:bg-white/10 transition-colors duration-state-change" data-design-text-token="label-lg">
+                  <span>Explore services</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Rounded Rectangular Bowl Photo + Tilted Saffron Sticker -->
+            <div class="lg:col-span-5 flex flex-col items-center lg:items-end gap-gutter-sm">
+              <div class="relative w-full max-w-[400px]">
+                <!-- Offset Saffron Botanical Frame Accent -->
+                <div class="hidden sm:block absolute inset-0 translate-x-3 -translate-y-3 rounded-xl border border-saffron/45 pointer-events-none" aria-hidden="true"></div>
+
+                <!-- Matted Deep-Jade Rounded Frame -->
+                <div class="relative p-2.5 rounded-xl bg-deep-jade/40 border border-white/25">
+                  <div class="rounded-lg overflow-hidden bg-deep-jade aspect-[4/5]">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBC1phDuz5Ng1Fm87O1e9yvxYetxtAGjR2FL1-Jw0TqbcC7xt_JE529uNJYUcpzgPimykIuTmM9u0TstFIv_GqEk7V-upB00RK_X9RcOpbN83OSaSH9kBl8No0qyHJ5R7fa6EKEv1NTvu1hpwXj-VDD5CyDzSWsmDbUkcpWCkGVIKMjtl7wdbRnI1LDhxfQhlYhdtOiGdL_CZriNQ40ymo1QjqYFIVD1thMh1hT-_mnIzjkrMzm" alt="Colorful gut-friendly grain bowl with leafy greens, tomatoes, avocado, and chickpeas" class="w-full h-full object-cover object-center transition-transform duration-surface-enter hover:scale-105">
+                  </div>
+                </div>
+
+                <!-- Tilted Saffron Sticker (Overlaps lower-left on desktop, sits below on tablet/mobile) -->
+                <a href="#meal-guide" class="group mt-gutter-md lg:mt-0 lg:absolute lg:-bottom-4 lg:-left-10 flex items-center gap-gutter-md p-gutter-sm pr-gutter-md rounded-md bg-saffron text-ink border border-ink/10 shadow-sm lg:-rotate-3 hover:rotate-0 transition-transform duration-state-change">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBC1phDuz5Ng1Fm87O1e9yvxYetxtAGjR2FL1-Jw0TqbcC7xt_JE529uNJYUcpzgPimykIuTmM9u0TstFIv_GqEk7V-upB00RK_X9RcOpbN83OSaSH9kBl8No0qyHJ5R7fa6EKEv1NTvu1hpwXj-VDD5CyDzSWsmDbUkcpWCkGVIKMjtl7wdbRnI1LDhxfQhlYhdtOiGdL_CZriNQ40ymo1QjqYFIVD1thMh1hT-_mnIzjkrMzm" alt class="w-11 h-11 rounded-full object-cover shrink-0 border border-ink/10">
+                  <div class="flex flex-col">
+                    <span class="font-label text-label-lg text-ink" data-design-text-token="label-lg">Free 7-day meal guide</span>
+                    <span class="font-label text-label-sm text-ink/80" data-design-text-token="label-sm">18 anti-bloat recipes</span>
+                  </div>
+                  <span class="material-symbols-outlined text-title-lg text-ink transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+
+              <p class="font-label text-label-sm text-white text-center lg:text-right pt-gutter-sm lg:pt-gutter-md" data-design-text-token="label-sm">
+                Pallavi Sharma, MS, RDN · Clinical gut health &amp; weight care
+              </p>
+            </div>
+
+          </div>
+
+          <!-- Hero Bottom Trust Strip -->
+          <div class="mt-gutter-xl pt-gutter-lg border-t border-white/20 grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-saffron shrink-0" aria-hidden="true">verified_user</span>
+              <span class="font-body text-body-md text-white" data-design-text-token="body-md">Board-certified clinical care (RDN, LDN)</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-saffron shrink-0" aria-hidden="true">videocam</span>
+              <span class="font-body text-body-md text-white" data-design-text-token="body-md">1:1 virtual &amp; local consultations</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-saffron shrink-0" aria-hidden="true">receipt_long</span>
+              <span class="font-body text-body-md text-white" data-design-text-token="body-md">HSA/FSA &amp; superbill ready</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Soft Layered Wave Divider into Paper -->
+        <div class="absolute bottom-0 left-0 right-0 leading-none pointer-events-none" aria-hidden="true">
+          <svg class="w-full h-14 md:h-20" viewBox="0 0 1440 80" preserveAspectRatio="none">
+            <path class="text-paper/20" fill="currentColor" d="M0,44 C320,8 680,68 1080,32 C1260,16 1380,26 1440,36 L1440,80 L0,80 Z"></path>
+            <path class="text-paper" fill="currentColor" d="M0,56 C380,18 760,72 1140,36 C1290,22 1380,34 1440,46 L1440,80 L0,80 Z"></path>
+          </svg>
+        </div>
+      </section>
+
+      <!-- 2. APPROACH SECTION (Paper #FBFCF9) -->
+      <section id="approach" class="bg-paper py-16 lg:py-section reveal-section">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg lg:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+            <!-- Left Column: Rounded Portrait Frame + Bottom-Right Saffron Rating Sticker -->
+            <div class="lg:col-span-5 flex flex-col items-center lg:items-start">
+              <div class="relative w-full max-w-[400px]">
+                <div class="p-2 rounded-xl bg-jade-tint border border-jade-line">
+                  <div class="rounded-lg overflow-hidden bg-jade-tint aspect-[4/5]">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAyvfNTti1jDVtYPnz8UDiAa6zzdD7_FaDc606k1Pq5K2gdFl2Pf3dJP3v7KdZECz9LzlrIY16aaPIpMej-voxJHjT4v7rxptie7OXY0yScwHB9vlicprp8dPVN0euTQcmLM8LMDiMYSd8On8O-nBQGH6Gw4HPOc78RNUxZD-Nel8TqmwG8-KnQguAQ22WeVxIHqcBI7b2wky06xjLtDdRgOf2X9sj2wr8EN0-6kNknDe3Y9c63Zxk5vQ" alt="Pallavi Sharma preparing fresh greens in a bright kitchen" class="w-full h-full object-cover object-center transition-transform duration-surface-enter hover:scale-105">
+                  </div>
+                </div>
+
+                <!-- Saffron Rating Sticker (Bottom-right like hero free meal guide) -->
+                <div class="mt-gutter-md lg:mt-0 lg:absolute lg:-bottom-4 lg:-right-8 flex items-center gap-gutter-md p-gutter-sm pr-gutter-md rounded-md bg-saffron text-ink border border-ink/10 shadow-sm lg:rotate-2 hover:rotate-0 transition-transform duration-state-change">
+                  <span class="w-11 h-11 rounded-full bg-white/70 border border-ink/10 inline-flex items-center justify-center shrink-0" aria-hidden="true">
+                    <span class="material-symbols-outlined text-title-lg text-ink" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  </span>
+                  <span class="font-label text-label-lg text-ink tabular-nums" data-design-text-token="label-lg">4.9 / 5 across 120+ 1:1 plans</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Heading + Stacked Principles List -->
+            <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-ink text-balance" data-design-text-token="headline-lg">
+                  A holistic, root-cause approach.
+                </h2>
+                <p class="font-body text-body-lg text-muted max-w-prose text-pretty" data-design-text-token="body-lg">
+                  Quick-fix meal templates rarely last past week two. We look at your lab markers, digestion, sleep, and daily schedule to build nutrition that works with your physiology.
+                </p>
+              </div>
+
+              <div class="flex flex-col divide-y divide-jade-line border-y border-jade-line">
+                <div class="py-gutter-md flex items-start gap-gutter-md">
+                  <span class="w-10 h-10 rounded-full bg-jade-tint text-jade inline-flex items-center justify-center shrink-0" aria-hidden="true">
+                    <span class="material-symbols-outlined text-title-lg">biotech</span>
+                  </span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-body text-title-lg text-ink" data-design-text-token="title-lg">Comprehensive root-cause analysis</h3>
+                    <p class="font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">We connect labs, gut symptoms, and meal timing instead of masking flare-ups.</p>
+                  </div>
+                </div>
+
+                <div class="py-gutter-md flex items-start gap-gutter-md">
+                  <span class="w-10 h-10 rounded-full bg-jade-tint text-jade inline-flex items-center justify-center shrink-0" aria-hidden="true">
+                    <span class="material-symbols-outlined text-title-lg">science</span>
+                  </span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-body text-title-lg text-ink" data-design-text-token="title-lg">Science-backed protocols</h3>
+                    <p class="font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">Clinical nutrition therapy grounded in peer-reviewed metabolic and microbiome research.</p>
+                  </div>
+                </div>
+
+                <div class="py-gutter-md flex items-start gap-gutter-md">
+                  <span class="w-10 h-10 rounded-full bg-jade-tint text-jade inline-flex items-center justify-center shrink-0" aria-hidden="true">
+                    <span class="material-symbols-outlined text-title-lg">forum</span>
+                  </span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-body text-title-lg text-ink" data-design-text-token="title-lg">Continuous guidance and support</h3>
+                    <p class="font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">Between-session check-ins keep your plan adaptable during travel and busy weeks.</p>
+                  </div>
+                </div>
+
+                <div class="py-gutter-md flex items-start gap-gutter-md">
+                  <span class="w-10 h-10 rounded-full bg-jade-tint text-jade inline-flex items-center justify-center shrink-0" aria-hidden="true">
+                    <span class="material-symbols-outlined text-title-lg">trending_up</span>
+                  </span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-body text-title-lg text-ink" data-design-text-token="title-lg">Long-term habit building</h3>
+                    <p class="font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">Practical grocery swaps and plate rhythms you can keep for years without counting.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. CLINICAL SPECIALTIES (Jade Tint #E6F2EA, White Tiles, wave in and out) -->
+      <section id="specialties" class="relative bg-jade-tint text-ink pt-20 pb-20 lg:pt-24 lg:pb-24 overflow-hidden reveal-section">
+        <!-- Top Wave from Paper -->
+        <div class="absolute top-0 left-0 right-0 leading-none pointer-events-none" aria-hidden="true">
+          <svg class="w-full h-8 md:h-12 text-paper" viewBox="0 0 1440 48" preserveAspectRatio="none" fill="currentColor">
+            <path d="M0,0 L1440,0 L1440,20 C1080,48 360,-8 0,30 Z"></path>
+          </svg>
+        </div>
+
+        <!-- Faint Edge Doodles -->
+        <svg class="hidden lg:block pointer-events-none absolute top-32 right-6 w-20 h-20 text-deep-jade opacity-15 doodle-drift" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M8 34h10l6-14 8 26 6-16 5 4h13"></path>
+        </svg>
+
+        <div class="max-w-[1200px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-ink text-balance" data-design-text-token="headline-lg">
+              Clinical specialties
+            </h2>
+            <p class="font-body text-body-lg text-muted text-pretty" data-design-text-token="body-lg">
+              Targeted nutrition therapy for managing complex health challenges.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+            <!-- Tile 1 -->
+            <article class="group rounded-xl bg-white border border-jade-line p-gutter-lg flex flex-col gap-gutter-md hover:-translate-y-1 hover:border-jade transition-all duration-state-change">
+              <span class="w-12 h-14 rounded-t-full rounded-b-sm bg-saffron text-ink inline-flex items-center justify-center transition-transform duration-state-change group-hover:-rotate-6" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-lg">straighten</span>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-headline-sm text-ink" data-design-text-token="headline-sm">Weight &amp; metabolic health</h3>
+                <p class="font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">Obesity, weight management, insulin resistance, diabetes, prediabetes, metabolic syndrome.</p>
+              </div>
+            </article>
+
+            <!-- Tile 2 -->
+            <article class="group rounded-xl bg-white border border-jade-line p-gutter-lg flex flex-col gap-gutter-md hover:-translate-y-1 hover:border-jade transition-all duration-state-change">
+              <span class="w-12 h-14 rounded-t-full rounded-b-sm bg-saffron text-ink inline-flex items-center justify-center transition-transform duration-state-change group-hover:-rotate-6" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-lg">woman</span>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-headline-sm text-ink" data-design-text-token="headline-sm">Women’s &amp; hormonal health</h3>
+                <p class="font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">PCOS/PCOD, thyroid balance, and cycle-supportive hormonal nutrition.</p>
+              </div>
+            </article>
+
+            <!-- Tile 3 -->
+            <article class="group rounded-xl bg-white border border-jade-line p-gutter-lg flex flex-col gap-gutter-md hover:-translate-y-1 hover:border-jade transition-all duration-state-change">
+              <span class="w-12 h-14 rounded-t-full rounded-b-sm bg-saffron text-ink inline-flex items-center justify-center transition-transform duration-state-change group-hover:-rotate-6" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-lg">monitor_heart</span>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-headline-sm text-ink" data-design-text-token="headline-sm">Cardiometabolic health</h3>
+                <p class="font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">Hypertension, high cholesterol, and fatty liver care through targeted dietary patterns.</p>
+              </div>
+            </article>
+
+            <!-- Tile 4 -->
+            <article class="group rounded-xl bg-white border border-jade-line p-gutter-lg flex flex-col gap-gutter-md hover:-translate-y-1 hover:border-jade transition-all duration-state-change">
+              <span class="w-12 h-14 rounded-t-full rounded-b-sm bg-saffron text-ink inline-flex items-center justify-center transition-transform duration-state-change group-hover:-rotate-6" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-lg">gastroenterology</span>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-headline-sm text-ink" data-design-text-token="headline-sm">Digestive health</h3>
+                <p class="font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">Gut health restoration, IBS symptom relief, chronic bloating, and acid reflux.</p>
+              </div>
+            </article>
+
+            <!-- Tile 5 -->
+            <article class="group rounded-xl bg-white border border-jade-line p-gutter-lg flex flex-col gap-gutter-md hover:-translate-y-1 hover:border-jade transition-all duration-state-change">
+              <span class="w-12 h-14 rounded-t-full rounded-b-sm bg-saffron text-ink inline-flex items-center justify-center transition-transform duration-state-change group-hover:-rotate-6" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-lg">nutrition</span>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-headline-sm text-ink" data-design-text-token="headline-sm">Nutritional health</h3>
+                <p class="font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">Correcting iron, vitamin D, and B12 deficiencies with food-first absorption strategies.</p>
+              </div>
+            </article>
+
+            <!-- Tile 6 -->
+            <article class="group rounded-xl bg-white border border-jade-line p-gutter-lg flex flex-col gap-gutter-md hover:-translate-y-1 hover:border-jade transition-all duration-state-change">
+              <span class="w-12 h-14 rounded-t-full rounded-b-sm bg-saffron text-ink inline-flex items-center justify-center transition-transform duration-state-change group-hover:-rotate-6" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-lg">fitness_center</span>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-headline-sm text-ink" data-design-text-token="headline-sm">Healthy weight gain</h3>
+                <p class="font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">Lean muscle development and steady nutritional rehabilitation without digestive strain.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Bottom Wave into Paper -->
+        <div class="absolute bottom-0 left-0 right-0 leading-none pointer-events-none" aria-hidden="true">
+          <svg class="w-full h-8 md:h-12 text-paper" viewBox="0 0 1440 48" preserveAspectRatio="none" fill="currentColor">
+            <path d="M0,18 C420,54 1020,-10 1440,26 L1440,48 L0,48 Z"></path>
+          </svg>
+        </div>
+      </section>
+
+      <!-- 4. SERVICES SECTION (Paper #FBFCF9) -->
+      <section id="services" class="bg-paper py-10 lg:py-12 reveal-section">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-lg">
+          <div class="max-w-2xl flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-ink text-balance" data-design-text-token="headline-lg">
+              Professional nutrition services
+            </h2>
+            <p class="font-body text-body-lg text-muted text-pretty" data-design-text-token="body-lg">
+              Structured 1:1 care tailored to your goals, labs, and kitchen.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Service 1 -->
+            <article class="group flex flex-col justify-between gap-gutter-sm h-full">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="w-full rounded-xl overflow-hidden border border-jade-line bg-jade-tint aspect-[16/9] mb-1">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-fVH9ZEnpEINTvowT6TYn-mjNNbQo-kTiiiHHkRJII2M4-IdJFKpZZEkL-oCLudWgKXXDer_WNLc9yDzaG661P-n7NbBQGFXoLDf0VzgJRxxo9hol4mobD9AaF6LZXe5mzil0ntexAQj20TJnp35kzlPp1HNzMZpLILDjVW1FxGuoAwJ5BTreI2oQHBuVd8xbcO_N3d70qbEgdCfnS1ZmQR04w4H8GGCP_4wKy8FNhbzG8uBxCfXej8BCKaK1xCY" alt="Balanced Mediterranean-inspired lunch plate with herbs and avocado" class="w-full h-full object-cover object-center transition-transform duration-surface-enter group-hover:scale-105">
+                </div>
+                <span class="font-label text-label-sm text-deep-jade tabular-nums" data-design-text-token="label-sm">16 weeks · 8 sessions</span>
+                <h3 class="font-headline text-headline-sm text-ink" data-design-text-token="headline-sm">Weight management</h3>
+                <p class="font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">
+                  Sustainable fat loss or healthy weight gain built around satiety, protein adequacy, and everyday meals without calorie obsession.
+                </p>
+              </div>
+              <a href="#footer-cta" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-deep-jade hover:text-deep-jade transition-colors duration-state-change w-fit pt-1" data-design-text-token="label-lg">
+                <span>Learn more</span>
+                <span class="material-symbols-outlined text-title-lg transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <!-- Service 2 -->
+            <article class="group flex flex-col justify-between gap-gutter-sm h-full">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="w-full rounded-xl overflow-hidden border border-jade-line bg-jade-tint aspect-[16/9] mb-1">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxlpjCTOz3oSYO5BIdnImZsF5ZxygwpFKDOGN57Ploj-2rH-p6OYZPWbh2Zxh1bthfGfsqjxojbEWOChfP2MNbXWKl6EBDnQv1-uzpT__pRnTWtwImYCJQJxRiQn51IievZpuaVJSQ05jfyfCyORqp_Xw3a7vN_kzvnST6sDnsGo6agfdAfwanLuMsaNyp-K9B1yog8bHkGM9xdKzHeCqIHB1gH1LfExHzTfWM86FzWM997KE5AQTSLtFJFYjbXlS6Bj6o" alt="Gut-soothing ginger, turmeric, herbs, and herbal tea on a sunlit counter" class="w-full h-full object-cover object-center transition-transform duration-surface-enter group-hover:scale-105">
+                </div>
+                <span class="font-label text-label-sm text-deep-jade tabular-nums" data-design-text-token="label-sm">12 weeks · 6 sessions</span>
+                <h3 class="font-headline text-headline-sm text-ink" data-design-text-token="headline-sm">Therapeutic nutrition</h3>
+                <p class="font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">
+                  Targeted medical nutrition therapy for PCOS, diabetes, thyroid, fatty liver, hypertension, high cholesterol, and IBS.
+                </p>
+              </div>
+              <a href="#footer-cta" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-deep-jade hover:text-deep-jade transition-colors duration-state-change w-fit pt-1" data-design-text-token="label-lg">
+                <span>Learn more</span>
+                <span class="material-symbols-outlined text-title-lg transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <!-- Service 3 -->
+            <article class="group flex flex-col justify-between gap-gutter-sm h-full">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="w-full rounded-xl overflow-hidden border border-jade-line bg-jade-tint aspect-[16/9] mb-1">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZQb_evMWTP1KYcNbbbd8kqrC3udIkniJ09GGXMSk3ICF3HdTumbeVJde7RhNI6AVseCHS7AAb1EE4HOWVxc04muTpIkct31W-IaD6tgjYQOcD3lzuRabo9dfcB3W42LI5lhaW4LVkTdw6n_vkxfSFLKJCpmwHssmtokfQNQS2CzWrT1T4fpsUzNbGSlxcVXT80fCEoC_pF5v9aEvz_C_aOcZVpWV6B5tq95hq4DnWLPno31uV3SHg1Dt2I8A4wJ0pDw" alt="Colorful seasonal berries, walnuts, olive oil, and whole grains" class="w-full h-full object-cover object-center transition-transform duration-surface-enter group-hover:scale-105">
+                </div>
+                <span class="font-label text-label-sm text-deep-jade" data-design-text-token="label-sm">Single session or ongoing</span>
+                <h3 class="font-headline text-headline-sm text-ink" data-design-text-token="headline-sm">Preventive nutrition</h3>
+                <p class="font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">
+                  Proactive lab reviews, micronutrient optimization, and energy-supporting meal rhythms for long-term resilience.
+                </p>
+              </div>
+              <a href="#footer-cta" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-deep-jade hover:text-deep-jade transition-colors duration-state-change w-fit pt-1" data-design-text-token="label-lg">
+                <span>Learn more</span>
+                <span class="material-symbols-outlined text-title-lg transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. FREE MEAL GUIDE SECTION (Jade Tint #E6F2EA) -->
+      <section id="meal-guide" class="relative bg-jade-tint py-16 lg:py-section overflow-hidden reveal-section">
+        <!-- Light Edge Doodle -->
+        <svg class="hidden lg:block pointer-events-none absolute top-12 left-8 w-20 h-20 text-deep-jade opacity-15 doodle-drift" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M32 18c-8-4-18 2-18 14 0 12 8 22 18 20 10 2 18-8 18-20 0-12-10-18-18-14z"></path>
+          <path d="M32 18c0-6 4-10 8-10"></path>
+        </svg>
+
+        <div class="max-w-[1200px] mx-auto px-gutter-lg lg:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+            <!-- Left Column: Copy + Email Opt-in -->
+            <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-ink text-balance" data-design-text-token="headline-lg">
+                Your free 7-day gut-friendly meal guide.
+              </h2>
+              <p class="font-body text-body-lg text-muted max-w-prose text-pretty" data-design-text-token="body-lg">
+                Eighteen gentle, anti-bloat recipes and simple grocery swaps designed by Pallavi to calm digestion in one week.
+              </p>
+
+              <form id="meal-guide-form" class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm pt-gutter-sm max-w-lg">
+                <label for="guide-email" class="sr-only">Email address</label>
+                <input id="guide-email" type="email" required placeholder="you@example.com" class="flex-1 px-gutter-lg py-3 rounded-full bg-white border border-jade-line text-ink placeholder:text-muted font-body text-body-md focus:border-jade focus:ring-jade">
+                <button type="submit" class="inline-flex items-center justify-center px-gutter-lg py-3 rounded-full bg-jade text-white font-label text-label-lg hover:bg-deep-jade transition-colors duration-state-change shrink-0" data-design-text-token="label-lg">
+                  Send me the guide
+                </button>
+              </form>
+              <p id="meal-guide-confirmation" hidden class="font-label text-label-sm text-deep-jade" data-design-text-token="label-sm">
+                Sent! Check your inbox for the 7-day gut-friendly meal guide.
+              </p>
+            </div>
+
+            <!-- Right Column: Round Bowl Photo + Rotating Dashed Ring + Saffron Free Badge -->
+            <div class="lg:col-span-5 flex justify-center">
+              <div class="relative w-64 h-64 sm:w-72 sm:h-72 flex items-center justify-center">
+                <svg class="absolute inset-0 w-full h-full text-jade/40 spin-slow" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+                  <circle cx="100" cy="100" r="95" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 8"></circle>
+                </svg>
+                <div class="w-52 h-52 sm:w-60 sm:h-60 rounded-full overflow-hidden border-2 border-white shadow-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBC1phDuz5Ng1Fm87O1e9yvxYetxtAGjR2FL1-Jw0TqbcC7xt_JE529uNJYUcpzgPimykIuTmM9u0TstFIv_GqEk7V-upB00RK_X9RcOpbN83OSaSH9kBl8No0qyHJ5R7fa6EKEv1NTvu1hpwXj-VDD5CyDzSWsmDbUkcpWCkGVIKMjtl7wdbRnI1LDhxfQhlYhdtOiGdL_CZriNQ40ymo1QjqYFIVD1thMh1hT-_mnIzjkrMzm" alt="7-day gut-friendly meal guide sample bowl" class="w-full h-full object-cover object-center">
+                </div>
+                <span class="absolute top-3 right-3 px-3.5 py-1.5 rounded-full bg-saffron text-ink font-label text-label-lg border border-ink/10 shadow-sm -rotate-6 hover:rotate-0 transition-transform duration-state-change" data-design-text-token="label-lg">
+                  Free
+                </span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. SUCCESS STORIES SECTION (White #FFFFFF) -->
+      <section id="stories" class="bg-white py-16 lg:py-section reveal-section">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-ink text-balance" data-design-text-token="headline-lg">
+            Patient success stories
+          </h2>
+
+          <!-- Large Pale-Jade Featured Quote Panel -->
+          <article class="rounded-xl bg-jade-tint border border-jade-line p-gutter-lg lg:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+            <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+              <blockquote class="font-headline text-headline-lg-mobile lg:text-headline-lg text-ink text-pretty" data-design-text-token="headline-lg">
+                “After years of afternoon bloating and guessing which foods triggered it, Pallavi helped me rebuild my meals around what I actually cook. Within ten weeks my digestion felt calm every single day.”
+              </blockquote>
+              <div class="flex items-center gap-gutter-md pt-gutter-xs">
+                <span class="w-11 h-11 rounded-full bg-jade text-white font-label text-label-lg inline-flex items-center justify-center shrink-0" aria-hidden="true">SM</span>
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="font-body text-title-lg text-ink" data-design-text-token="title-lg">Sarah M.</span>
+                  <span class="px-3 py-0.5 rounded-full bg-white border border-jade-line font-label text-label-sm text-deep-jade" data-design-text-token="label-sm">Digestive health</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-4 lg:border-l lg:border-jade-line lg:pl-gutter-xl flex flex-col sm:flex-row lg:flex-col gap-gutter-md lg:gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-lg-mobile lg:text-headline-lg text-deep-jade tabular-nums" data-design-text-token="headline-lg">10 weeks</span>
+                <span class="font-body text-body-md text-muted" data-design-text-token="body-md">To calm bloating &amp; identify triggers</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-lg-mobile lg:text-headline-lg text-deep-jade tabular-nums" data-design-text-token="headline-lg">120+ plans</span>
+                <span class="font-body text-body-md text-muted tabular-nums" data-design-text-token="body-md">Rated 4.9 / 5 by 1:1 clients</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Three-Column Shorter Quotes Separated by Thin Lines -->
+          <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-jade-line">
+            <article class="pb-gutter-lg md:pb-0 md:pr-gutter-lg flex flex-col justify-between gap-gutter-lg">
+              <p class="font-body text-body-md text-ink text-pretty" data-design-text-token="body-md">
+                “My blood pressure and triglycerides came down steadily over four months without giving up family dinners. Pallavi’s swaps were genuinely easy.”
+              </p>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-10 h-10 rounded-full bg-jade-tint text-deep-jade font-label text-label-lg inline-flex items-center justify-center shrink-0" aria-hidden="true">DL</span>
+                <div class="flex flex-col">
+                  <span class="font-body text-title-lg text-ink" data-design-text-token="title-lg">David L.</span>
+                  <span class="font-label text-label-sm text-muted" data-design-text-token="label-sm">Cardiometabolic health</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="py-gutter-lg md:py-0 md:px-gutter-lg flex flex-col justify-between gap-gutter-lg">
+              <p class="font-body text-body-md text-ink text-pretty" data-design-text-token="body-md">
+                “For the first time in years my PCOS fatigue lifted and my afternoon cravings disappeared. Every check-in felt supportive and practical.”
+              </p>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-10 h-10 rounded-full bg-jade-tint text-deep-jade font-label text-label-lg inline-flex items-center justify-center shrink-0" aria-hidden="true">ER</span>
+                <div class="flex flex-col">
+                  <span class="font-body text-title-lg text-ink" data-design-text-token="title-lg">Emily R.</span>
+                  <span class="font-label text-label-sm text-muted" data-design-text-token="label-sm">Women’s &amp; hormonal health</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="pt-gutter-lg md:pt-0 md:pl-gutter-lg flex flex-col justify-between gap-gutter-lg">
+              <p class="font-body text-body-md text-ink text-pretty" data-design-text-token="body-md">
+                “I lost 7 kg over five months without counting a single calorie. Having realistic weekday lunch ideas made it effortless to stick with.”
+              </p>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-10 h-10 rounded-full bg-jade-tint text-deep-jade font-label text-label-lg inline-flex items-center justify-center shrink-0" aria-hidden="true">AV</span>
+                <div class="flex flex-col">
+                  <span class="font-body text-title-lg text-ink" data-design-text-token="title-lg">Ananya V.</span>
+                  <span class="font-label text-label-sm text-muted" data-design-text-token="label-sm">Weight &amp; metabolic health</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. FAQ SECTION (Jade Tint #E6F2EA) -->
+      <section id="faq" class="bg-jade-tint py-16 lg:py-section reveal-section">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg lg:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+            <!-- Left Sticky Heading -->
+            <div class="lg:col-span-5 lg:sticky lg:top-28 flex flex-col gap-gutter-sm">
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-ink text-balance" data-design-text-token="headline-lg">
+                Frequently asked questions
+              </h2>
+              <p class="font-body text-body-lg text-muted text-pretty" data-design-text-token="body-lg">
+                Clear answers before you book your first 1:1 consultation.
+              </p>
+            </div>
+
+            <!-- Right 6 Accordion Rows -->
+            <div class="lg:col-span-7 divide-y divide-jade-line border-y border-jade-line">
+              <div class="faq-item py-gutter-md" data-open="true">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between gap-gutter-md text-left" aria-expanded="true">
+                  <span class="font-body text-title-lg text-ink" data-design-text-token="title-lg">Who can book a consultation?</span>
+                  <span class="w-8 h-8 rounded-full bg-white border border-jade-line text-jade inline-flex items-center justify-center shrink-0" aria-hidden="true">
+                    <span class="material-symbols-outlined text-title-lg faq-plus">remove</span>
+                  </span>
+                </button>
+                <div class="faq-answer">
+                  <div class="faq-answer-inner">
+                    <p class="pt-gutter-sm font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">
+                      Adults seeking evidence-led support for gut health, metabolic conditions, hormonal nutrition, or sustainable weight management—virtually or in person.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item py-gutter-md" data-open="false">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between gap-gutter-md text-left" aria-expanded="false">
+                  <span class="font-body text-title-lg text-ink" data-design-text-token="title-lg">What happens during the first consultation?</span>
+                  <span class="w-8 h-8 rounded-full bg-white border border-jade-line text-jade inline-flex items-center justify-center shrink-0" aria-hidden="true">
+                    <span class="material-symbols-outlined text-title-lg faq-plus">add</span>
+                  </span>
+                </button>
+                <div class="faq-answer">
+                  <div class="faq-answer-inner">
+                    <p class="pt-gutter-sm font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">
+                      We spend 60 minutes reviewing your health history, symptoms, lab work, sleep, and daily eating routine, then map out your first two weeks together.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item py-gutter-md" data-open="false">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between gap-gutter-md text-left" aria-expanded="false">
+                  <span class="font-body text-title-lg text-ink" data-design-text-token="title-lg">Will I get a personalized diet plan?</span>
+                  <span class="w-8 h-8 rounded-full bg-white border border-jade-line text-jade inline-flex items-center justify-center shrink-0" aria-hidden="true">
+                    <span class="material-symbols-outlined text-title-lg faq-plus">add</span>
+                  </span>
+                </button>
+                <div class="faq-answer">
+                  <div class="faq-answer-inner">
+                    <p class="pt-gutter-sm font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">
+                      Yes—built around your cultural foods, cooking habits, and schedule, with flexible meal frameworks rather than rigid, repetitive menus.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item py-gutter-md" data-open="false">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between gap-gutter-md text-left" aria-expanded="false">
+                  <span class="font-body text-title-lg text-ink" data-design-text-token="title-lg">Can I book for weight loss or weight gain?</span>
+                  <span class="w-8 h-8 rounded-full bg-white border border-jade-line text-jade inline-flex items-center justify-center shrink-0" aria-hidden="true">
+                    <span class="material-symbols-outlined text-title-lg faq-plus">add</span>
+                  </span>
+                </button>
+                <div class="faq-answer">
+                  <div class="faq-answer-inner">
+                    <p class="pt-gutter-sm font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">
+                      Both. Whether your goal is sustainable fat loss or healthy lean muscle gain, protocols prioritize nourishment, energy, and metabolic health.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item py-gutter-md" data-open="false">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between gap-gutter-md text-left" aria-expanded="false">
+                  <span class="font-body text-title-lg text-ink" data-design-text-token="title-lg">Can I consult for health conditions?</span>
+                  <span class="w-8 h-8 rounded-full bg-white border border-jade-line text-jade inline-flex items-center justify-center shrink-0" aria-hidden="true">
+                    <span class="material-symbols-outlined text-title-lg faq-plus">add</span>
+                  </span>
+                </button>
+                <div class="faq-answer">
+                  <div class="faq-answer-inner">
+                    <p class="pt-gutter-sm font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">
+                      Yes. Pallavi provides clinical nutrition therapy for IBS, reflux, PCOS, thyroid conditions, prediabetes, diabetes, fatty liver, and high cholesterol.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item py-gutter-md" data-open="false">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between gap-gutter-md text-left" aria-expanded="false">
+                  <span class="font-body text-title-lg text-ink" data-design-text-token="title-lg">Do I need to share my medical reports?</span>
+                  <span class="w-8 h-8 rounded-full bg-white border border-jade-line text-jade inline-flex items-center justify-center shrink-0" aria-hidden="true">
+                    <span class="material-symbols-outlined text-title-lg faq-plus">add</span>
+                  </span>
+                </button>
+                <div class="faq-answer">
+                  <div class="faq-answer-inner">
+                    <p class="pt-gutter-sm font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">
+                      Recent blood work from the past six months is helpful if you have it, though it is not required to get started—we can review labs anytime.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 8. FOOTER (Jade #00874A, white text, wave in) -->
+    <footer id="footer-cta" class="relative bg-jade text-white pt-20 pb-12 lg:pt-24 overflow-hidden">
+      <!-- Top Wave from Jade Tint -->
+      <div class="absolute top-0 left-0 right-0 leading-none pointer-events-none" aria-hidden="true">
+        <svg class="w-full h-8 md:h-12 text-jade-tint" viewBox="0 0 1440 48" preserveAspectRatio="none" fill="currentColor">
+          <path d="M0,0 L1440,0 L1440,22 C1060,52 380,-10 0,28 Z"></path>
+        </svg>
+      </div>
+
+      <!-- Faint Thin-Line Food & Health Doodles (Desktop Edges Only) -->
+      <svg class="hidden lg:block pointer-events-none absolute top-24 left-6 w-20 h-20 text-white opacity-15 doodle-drift" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <circle cx="32" cy="32" r="22"></circle>
+        <path d="M32 10v44M10 32h44M16.5 16.5l31 31M47.5 16.5l-31 31"></path>
+      </svg>
+      <svg class="hidden lg:block pointer-events-none absolute bottom-16 left-8 w-20 h-20 text-white opacity-15 doodle-drift-alt" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M32 54V24"></path>
+        <path d="M32 32c-10 0-16-8-16-18 10 0 16 8 16 18z"></path>
+        <path d="M32 26c10 0 16-8 16-18-10 0-16 8-16 18z"></path>
+      </svg>
+      <svg class="hidden lg:block pointer-events-none absolute top-24 right-8 w-20 h-20 text-white opacity-15 doodle-drift-alt" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M32 18c-8-4-18 2-18 14 0 12 8 22 18 20 10 2 18-8 18-20 0-12-10-18-18-14z"></path>
+        <path d="M32 18c0-6 4-10 8-10"></path>
+      </svg>
+      <svg class="hidden lg:block pointer-events-none absolute bottom-16 right-6 w-20 h-20 text-white opacity-15 doodle-drift" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M8 34h10l6-14 8 26 6-16 5 4h13"></path>
+      </svg>
+
+      <div class="max-w-[1200px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+
+        <!-- Top Row: CTA Heading & Dual Pills -->
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg pb-gutter-xl border-b border-white/20">
+          <div class="flex flex-col gap-gutter-sm max-w-xl">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-white text-balance" data-design-text-token="headline-lg">
+              Ready to transform your health?
+            </h2>
+            <p class="font-body text-body-lg text-white text-pretty" data-design-text-token="body-lg">
+              Start with a 15-minute discovery call to talk through your goals and find the right 1:1 plan.
+            </p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-md shrink-0">
+            <a href="#hero" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-white text-deep-jade font-label text-label-lg hover:bg-jade-tint transition-colors duration-state-change" data-design-text-token="label-lg">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_today</span>
+              <span>Book consultation</span>
+            </a>
+            <a href="mailto:hello@pallavisharmanutrition.com" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full border border-white/40 text-white font-label text-label-lg hover:bg-white/10 transition-colors duration-state-change" data-design-text-token="label-lg">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+              <span>Chat on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Four Columns (1-col on mobile, 2x2 on tablet, 4-col on desktop) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg lg:gap-gutter-xl">
+          <div class="col-span-1 flex flex-col gap-gutter-sm">
+            <a href="#hero" class="inline-flex items-center gap-gutter-sm w-fit">
+              <span class="w-8 h-8 rounded-full bg-white text-jade inline-flex items-center justify-center shrink-0" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;">eco</span>
+              </span>
+              <span class="font-headline text-headline-sm text-white" data-design-text-token="headline-sm">Pallavi Sharma</span>
+            </a>
+            <p class="font-body text-body-md text-white text-pretty" data-design-text-token="body-md">
+              Independent clinical dietetics for gut health, metabolic care, and everyday meals.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <h3 class="saffron-heading-line font-label text-label-lg text-white" data-design-text-token="label-lg">Explore</h3>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li><a href="#approach" class="font-body text-body-md text-white hover:text-saffron transition-colors duration-state-change" data-design-text-token="body-md">Approach</a></li>
+              <li><a href="#specialties" class="font-body text-body-md text-white hover:text-saffron transition-colors duration-state-change" data-design-text-token="body-md">Specialties</a></li>
+              <li><a href="#stories" class="font-body text-body-md text-white hover:text-saffron transition-colors duration-state-change" data-design-text-token="body-md">Patient stories</a></li>
+              <li><a href="#faq" class="font-body text-body-md text-white hover:text-saffron transition-colors duration-state-change" data-design-text-token="body-md">FAQ</a></li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <h3 class="saffron-heading-line font-label text-label-lg text-white" data-design-text-token="label-lg">Services</h3>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li><a href="#services" class="font-body text-body-md text-white hover:text-saffron transition-colors duration-state-change" data-design-text-token="body-md">Weight management</a></li>
+              <li><a href="#services" class="font-body text-body-md text-white hover:text-saffron transition-colors duration-state-change" data-design-text-token="body-md">Therapeutic nutrition</a></li>
+              <li><a href="#services" class="font-body text-body-md text-white hover:text-saffron transition-colors duration-state-change" data-design-text-token="body-md">Preventive nutrition</a></li>
+              <li><a href="#meal-guide" class="font-body text-body-md text-white hover:text-saffron transition-colors duration-state-change" data-design-text-token="body-md">Free 7-day meal guide</a></li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <h3 class="saffron-heading-line font-label text-label-lg text-white" data-design-text-token="label-lg">Consultations</h3>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li class="font-body text-body-md text-white" data-design-text-token="body-md">1:1 virtual &amp; local visits</li>
+              <li class="font-body text-body-md text-white tabular-nums" data-design-text-token="body-md">Mon–Fri 9:00 AM–6:00 PM</li>
+              <li><a href="mailto:hello@pallavisharmanutrition.com" class="font-body text-body-md text-white underline decoration-saffron decoration-2 underline-offset-4 hover:text-saffron break-all" data-design-text-token="body-md">hello@pallavisharmanutrition.com</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="pt-gutter-lg border-t border-white/20 flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <span class="font-body text-body-md text-white" data-design-text-token="body-md">© 2026 Pallavi Sharma Nutrition. All rights reserved.</span>
+          <div class="flex items-center gap-gutter-lg">
+            <a href="#hero" class="font-body text-body-md text-white hover:text-white" data-design-text-token="body-md">Privacy policy</a>
+            <a href="#hero" class="font-body text-body-md text-white hover:text-white" data-design-text-token="body-md">Terms of care</a>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
   </div>
-</section>
-<div class="bg-paper" aria-hidden="true"><svg viewBox="0 0 1440 56" preserveAspectRatio="none" class="block w-full h-8 md:h-14"><path fill="#00874A" d="M0 28C240 0 480 0 720 28S1200 56 1440 28V56H0Z"/></svg></div>
-<section id="specialties" class="relative overflow-hidden bg-jade text-white py-14 lg:py-20">
-  <div class="hidden lg:block pointer-events-none text-white/25" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 64" class="float absolute right-[3%] top-10 w-14" style="--r:12deg"><path d="M32 18C20 8 6 18 8 36C10 52 22 60 32 54C42 60 54 52 56 36C58 18 44 8 32 18ZM32 18C32 12 34 6 40 4"/></svg><svg fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 64" class="float absolute left-[2%] bottom-10 w-12" style="--r:-10deg"><circle cx="32" cy="32" r="28"/><circle cx="32" cy="32" r="21"/><path d="M32 11V53M11 32H53M17 17L47 47M47 17L17 47"/></svg></div>
-  <div class="max-w-[1200px] mx-auto px-6 lg:px-10 relative">
-    <div class="mb-8 lg:mb-10 max-w-2xl"><h2 class="rv font-serif text-4xl lg:text-[2.75rem] leading-[1.08] text-balance">Clinical specialties</h2><p class="rv text-white text-lg mt-4">Targeted nutrition therapy for managing complex health challenges.</p></div>
-    <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-5"><li class="rv"><div class="group h-full rounded-[2rem] border border-white/25 bg-jade-deep/30 p-5 lg:p-6 hover:bg-jade-deep/45 hover:-translate-y-1 transition-all duration-300"><span class="grid place-items-center w-12 h-14 rounded-t-full rounded-b-xl bg-saffron text-jade-ink group-hover:scale-110 transition-transform duration-300"><span class="material-symbols-outlined ">straighten</span></span><h3 class="font-serif text-xl mt-4">Weight &amp; metabolic health</h3><p class="mt-1.5 text-[15px] leading-relaxed">Obesity, weight management, insulin resistance, diabetes, prediabetes &amp; metabolic syndrome</p></div></li><li class="rv"><div class="group h-full rounded-[2rem] border border-white/25 bg-jade-deep/30 p-5 lg:p-6 hover:bg-jade-deep/45 hover:-translate-y-1 transition-all duration-300"><span class="grid place-items-center w-12 h-14 rounded-t-full rounded-b-xl bg-saffron text-jade-ink group-hover:scale-110 transition-transform duration-300"><span class="material-symbols-outlined ">woman</span></span><h3 class="font-serif text-xl mt-4">Women&rsquo;s &amp; hormonal health</h3><p class="mt-1.5 text-[15px] leading-relaxed">PCOS/PCOD, thyroid health, hormonal nutrition &amp; women&rsquo;s wellness</p></div></li><li class="rv"><div class="group h-full rounded-[2rem] border border-white/25 bg-jade-deep/30 p-5 lg:p-6 hover:bg-jade-deep/45 hover:-translate-y-1 transition-all duration-300"><span class="grid place-items-center w-12 h-14 rounded-t-full rounded-b-xl bg-saffron text-jade-ink group-hover:scale-110 transition-transform duration-300"><span class="material-symbols-outlined ">ecg_heart</span></span><h3 class="font-serif text-xl mt-4">Cardiometabolic health</h3><p class="mt-1.5 text-[15px] leading-relaxed">Hypertension, high cholesterol, cardiovascular health &amp; fatty liver</p></div></li><li class="rv"><div class="group h-full rounded-[2rem] border border-white/25 bg-jade-deep/30 p-5 lg:p-6 hover:bg-jade-deep/45 hover:-translate-y-1 transition-all duration-300"><span class="grid place-items-center w-12 h-14 rounded-t-full rounded-b-xl bg-saffron text-jade-ink group-hover:scale-110 transition-transform duration-300"><span class="material-symbols-outlined ">gastroenterology</span></span><h3 class="font-serif text-xl mt-4">Digestive health</h3><p class="mt-1.5 text-[15px] leading-relaxed">Gut health, IBS, bloating, reflux &amp; other digestive concerns</p></div></li><li class="rv"><div class="group h-full rounded-[2rem] border border-white/25 bg-jade-deep/30 p-5 lg:p-6 hover:bg-jade-deep/45 hover:-translate-y-1 transition-all duration-300"><span class="grid place-items-center w-12 h-14 rounded-t-full rounded-b-xl bg-saffron text-jade-ink group-hover:scale-110 transition-transform duration-300"><span class="material-symbols-outlined ">nutrition</span></span><h3 class="font-serif text-xl mt-4">Nutritional health</h3><p class="mt-1.5 text-[15px] leading-relaxed">Iron, vitamin D, B12 and other nutritional deficiencies</p></div></li><li class="rv"><div class="group h-full rounded-[2rem] border border-white/25 bg-jade-deep/30 p-5 lg:p-6 hover:bg-jade-deep/45 hover:-translate-y-1 transition-all duration-300"><span class="grid place-items-center w-12 h-14 rounded-t-full rounded-b-xl bg-saffron text-jade-ink group-hover:scale-110 transition-transform duration-300"><span class="material-symbols-outlined ">exercise</span></span><h3 class="font-serif text-xl mt-4">Healthy weight gain</h3><p class="mt-1.5 text-[15px] leading-relaxed">Lean muscle development &amp; nutritional rehabilitation</p></div></li></ul>
-  </div>
-</section>
-<div class="bg-jade" aria-hidden="true"><svg viewBox="0 0 1440 56" preserveAspectRatio="none" class="block w-full h-8 md:h-14"><path fill="#FBFCF9" d="M0 28C240 0 480 0 720 28S1200 56 1440 28V56H0Z"/></svg></div>
-<section id="services" class="py-14 lg:py-20">
-  <div class="max-w-[1200px] mx-auto px-6 lg:px-10">
-    <div class="mb-8 lg:mb-10 max-w-2xl"><h2 class="rv font-serif text-4xl lg:text-[2.75rem] leading-[1.08] text-balance">Professional nutrition services</h2><p class="rv text-jade-mute text-lg mt-4">Expert guidance tailored to your clinical and metabolic needs. Every plan is built around your labs, symptoms, and kitchen.</p></div>
-    <div class="grid md:grid-cols-3 gap-8"><article class="rv group flex flex-col"><div class="relative grid place-items-center overflow-hidden rounded-t-[999px] rounded-b-2xl bg-jade-tint aspect-[6/5]"><span class="absolute w-36 h-36 rounded-full bg-saffron group-hover:scale-110 transition-transform duration-700"></span><svg viewBox="0 0 64 64" fill="none" stroke="#0A3D27" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="relative w-24 float" style="--r:0deg" aria-hidden="true"><path d="M32 18C20 8 6 18 8 36C10 52 22 60 32 54C42 60 54 52 56 36C58 18 44 8 32 18ZM32 18C32 12 34 6 40 4"/></svg></div><p class="text-jade-deep font-semibold mt-4">16 weeks, 8 sessions</p><h3 class="font-serif text-2xl mt-1">Weight management</h3><p class="text-jade-mute mt-3">Personalized plans to reach and maintain a healthy weight through sustainable eating habits, balanced nutrition, and lifestyle changes.</p><a href="#book" class="mt-auto pt-6 inline-flex items-center gap-2 font-semibold text-jade-deep underline underline-offset-4 decoration-jade-line hover:decoration-jade">Learn more<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span></a></article><article class="rv group flex flex-col"><div class="relative grid place-items-center overflow-hidden rounded-t-[999px] rounded-b-2xl bg-jade-tint aspect-[6/5]"><span class="absolute w-36 h-36 rounded-full bg-saffron group-hover:scale-110 transition-transform duration-700"></span><svg viewBox="0 0 64 64" fill="none" stroke="#0A3D27" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="relative w-24 float" style="--r:0deg" aria-hidden="true"><path d="M6 34H18L25 18L34 50L42 28L47 34H58"/></svg></div><p class="text-jade-deep font-semibold mt-4">12 weeks, 6 sessions</p><h3 class="font-serif text-2xl mt-1">Therapeutic nutrition</h3><p class="text-jade-mute mt-3">Support for PCOS/PCOD, diabetes, thyroid disorders, insulin resistance, fatty liver, hypertension, high cholesterol, and IBS.</p><a href="#book" class="mt-auto pt-6 inline-flex items-center gap-2 font-semibold text-jade-deep underline underline-offset-4 decoration-jade-line hover:decoration-jade">Learn more<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span></a></article><article class="rv group flex flex-col"><div class="relative grid place-items-center overflow-hidden rounded-t-[999px] rounded-b-2xl bg-jade-tint aspect-[6/5]"><span class="absolute w-36 h-36 rounded-full bg-saffron group-hover:scale-110 transition-transform duration-700"></span><svg viewBox="0 0 64 64" fill="none" stroke="#0A3D27" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="relative w-24 float" style="--r:0deg" aria-hidden="true"><path d="M32 60V30M32 34C32 20 20 14 8 16C8 30 18 36 32 34ZM32 28C32 16 42 8 56 10C56 24 46 32 32 28Z"/></svg></div><p class="text-jade-deep font-semibold mt-4">Single session or ongoing</p><h3 class="font-serif text-2xl mt-1">Preventive nutrition</h3><p class="text-jade-mute mt-3">Build healthy habits today for a healthier tomorrow: guidance to prevent nutritional gaps and lifestyle-related concerns.</p><a href="#book" class="mt-auto pt-6 inline-flex items-center gap-2 font-semibold text-jade-deep underline underline-offset-4 decoration-jade-line hover:decoration-jade">Learn more<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span></a></article></div>
-  </div>
-</section>
-<div class="bg-paper" aria-hidden="true"><svg viewBox="0 0 1440 56" preserveAspectRatio="none" class="block w-full h-8 md:h-14"><path fill="#E6F2EA" d="M0 28C240 0 480 0 720 28S1200 56 1440 28V56H0Z"/></svg></div>
-<section id="meal-guide" class="relative overflow-hidden bg-jade-tint py-12 lg:py-16">
-  <div class="hidden md:block pointer-events-none text-jade/25" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 64" class="float absolute left-[3%] bottom-8 w-10 2xl:w-14" style="--r:-10deg"><circle cx="32" cy="32" r="28"/><circle cx="32" cy="32" r="21"/><path d="M32 11V53M11 32H53M17 17L47 47M47 17L17 47"/></svg><svg fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 64" class="float absolute right-[4%] top-8 w-10 2xl:w-14" style="--r:8deg"><path d="M6 34H18L25 18L34 50L42 28L47 34H58"/></svg></div>
-  <div class="max-w-[1200px] mx-auto px-6 lg:px-10 relative grid lg:grid-cols-12 gap-12 items-center">
-    <div class="rv lg:col-span-7">
-      <h2 class="font-serif text-4xl lg:text-[2.75rem] leading-[1.08] text-balance">Your free 7-day gut-friendly meal guide.</h2>
-      <p class="text-lg text-jade-mute mt-5 max-w-xl">18 anti-bloat recipes and a grocery swap list, sent straight to your inbox. No spreadsheets, no forbidden-food lists.</p>
-      <form onsubmit="return false" class="mt-8 flex flex-col sm:flex-row gap-3 max-w-xl"><label class="sr-only" for="em">Email address</label><input id="em" type="email" placeholder="Your email address" class="flex-1 rounded-full border border-jade-line bg-white px-6 py-3.5 placeholder:text-jade-mute"><button class="lift inline-flex items-center justify-center gap-2 rounded-full bg-jade text-white px-7 py-3.5 font-semibold hover:bg-jade-deep">Send me the guide</button></form>
-    </div>
-    <div class="rv lg:col-span-5 relative w-56 sm:w-64 mx-auto"><div class="absolute -inset-4 rounded-full border border-dashed border-jade/50 animate-[spin_50s_linear_infinite]"></div>
-      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPThKFYv5AZHEruw4DzmRULKceu79PGIat84EEz59NFfkkiDzrUfPgP7K24y08ol35H6FcHgeZnUU_FZVQS7VC4qKCPWjynObsZPw63Xs5qBYbwtIdUFX27POgqzBnWVw_PptFBNbq_VVolQdPgicnuTPNzLJYC60omLqUP1jcDwfXxIpCeS5yaM9mTE6kutJYDj2V76VrzONSOnJBCs8JhbS3y2I7S6T7wR-sre0bzSrd_1yO" alt="Grain bowl with roasted vegetables and fermented cabbage" onerror="this.alt=''" class="bg-white w-full aspect-square rounded-full object-cover">
-      <span class="float absolute -top-2 -right-2 grid place-items-center w-20 h-20 rounded-full bg-saffron text-jade-ink font-serif text-lg leading-none" style="--r:12deg">Free</span></div>
-  </div>
-</section>
-<div class="bg-jade-tint" aria-hidden="true"><svg viewBox="0 0 1440 56" preserveAspectRatio="none" class="block w-full h-8 md:h-14"><path fill="#FFFFFF" d="M0 28C240 0 480 0 720 28S1200 56 1440 28V56H0Z"/></svg></div>
-<section id="stories" class="bg-white py-14 lg:py-20"><div class="max-w-[1200px] mx-auto px-6 lg:px-10">
-  <div class="mb-8 lg:mb-10 max-w-2xl"><h2 class="rv font-serif text-4xl lg:text-[2.75rem] leading-[1.08] text-balance">Patient success stories</h2></div>
-  <figure class="rv grid lg:grid-cols-12 gap-10 items-center bg-jade-tint rounded-[2rem] p-6 lg:p-9">
-    <div class="lg:col-span-8"><blockquote class="font-serif text-2xl lg:text-[26px] leading-snug text-pretty">&ldquo;The gut protocol completely changed my life. After years of dealing with severe IBS, I finally have my energy back and no longer fear eating.&rdquo;</blockquote>
-    <figcaption class="flex items-center gap-4 mt-8"><img src="https://i.pravatar.cc/112?img=47" alt="Portrait of Sarah M." onerror="this.alt=''" class="w-14 h-14 rounded-full bg-jade-line"><span><b class="block">Sarah M.</b><span class="text-jade-mute">Digestive health</span></span></figcaption></div>
-    <dl class="lg:col-span-4 lg:border-l lg:border-jade-line lg:pl-10 space-y-6"><div><dt class="font-serif text-3xl text-jade">10 weeks</dt><dd class="text-jade-mute">Bloating and reflux triggers identified without strict elimination</dd></div><div><dt class="font-serif text-3xl text-jade">120+</dt><dd class="text-jade-mute">1:1 nutrition plans, rated 4.9 / 5</dd></div></dl>
-  </figure>
-  <div class="grid lg:grid-cols-3 gap-8 lg:gap-0 mt-10"><figure class="rv flex flex-col lg:px-8 lg:border-l lg:border-jade-line first:lg:border-l-0 first:lg:pl-0 last:lg:pr-0 max-lg:border-t max-lg:border-jade-line max-lg:pt-8 first:max-lg:border-t-0 first:max-lg:pt-0"><p class="text-jade-deep font-semibold">Cardiometabolic health</p><blockquote class="mt-3 text-lg">&ldquo;My cholesterol dropped 40 points in just 3 months without medication. The nutrition strategies were realistic and easy to fit into my busy life.&rdquo;</blockquote><figcaption class="flex items-center gap-3 mt-auto pt-6"><img src="https://i.pravatar.cc/96?img=12" alt="Portrait of David L." onerror="this.alt=''" class="w-12 h-12 rounded-full bg-jade-line"><span class="font-semibold">David L.</span></figcaption></figure><figure class="rv flex flex-col lg:px-8 lg:border-l lg:border-jade-line first:lg:border-l-0 first:lg:pl-0 last:lg:pr-0 max-lg:border-t max-lg:border-jade-line max-lg:pt-8 first:max-lg:border-t-0 first:max-lg:pt-0"><p class="text-jade-deep font-semibold">Women&rsquo;s &amp; hormonal health</p><blockquote class="mt-3 text-lg">&ldquo;Understanding my Hashimoto&rsquo;s triggers was the key. The anti-inflammatory plan was a game changer for my daily fatigue.&rdquo;</blockquote><figcaption class="flex items-center gap-3 mt-auto pt-6"><img src="https://i.pravatar.cc/96?img=32" alt="Portrait of Emily R." onerror="this.alt=''" class="w-12 h-12 rounded-full bg-jade-line"><span class="font-semibold">Emily R.</span></figcaption></figure><figure class="rv flex flex-col lg:px-8 lg:border-l lg:border-jade-line first:lg:border-l-0 first:lg:pl-0 last:lg:pr-0 max-lg:border-t max-lg:border-jade-line max-lg:pt-8 first:max-lg:border-t-0 first:max-lg:pt-0"><p class="text-jade-deep font-semibold">Weight &amp; metabolic health</p><blockquote class="mt-3 text-lg">&ldquo;I lost 7 kg over five months without counting a single calorie. Realistic home-cooked and weekday lunch swaps made it effortless to stick with.&rdquo;</blockquote><figcaption class="flex items-center gap-3 mt-auto pt-6"><img src="https://i.pravatar.cc/96?img=15" alt="Portrait of Ananya V." onerror="this.alt=''" class="w-12 h-12 rounded-full bg-jade-line"><span class="font-semibold">Ananya V.</span></figcaption></figure></div>
-</div></section>
-<div class="bg-white" aria-hidden="true"><svg viewBox="0 0 1440 56" preserveAspectRatio="none" class="block w-full h-8 md:h-14"><path fill="#E6F2EA" d="M0 28C240 0 480 0 720 28S1200 56 1440 28V56H0Z"/></svg></div>
-<section id="faq" class="bg-jade-tint py-12 lg:py-16"><div class="max-w-[1200px] mx-auto px-6 lg:px-10 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
-  <div class="rv lg:col-span-4 lg:sticky lg:top-28"><h2 class="font-serif text-4xl lg:text-[2.75rem] leading-[1.08]">Frequently asked questions</h2><p class="text-jade-mute text-lg mt-4">Common questions about the consultation process and how we work together.</p></div>
-  <div class="lg:col-span-8 border-t border-jade-deep/30"><details class="rv group border-b border-jade-deep/30"><summary class="flex items-center justify-between gap-6 py-4 cursor-pointer list-none font-semibold text-lg hover:text-jade">Who can book a consultation?<span class="pl grid place-items-center shrink-0 w-9 h-9 rounded-full bg-white text-jade-deep transition-transform duration-300"><span class="material-symbols-outlined ">add</span></span></summary><p class="ans pb-6 pr-12 text-jade-mute text-[17px]">Adults looking for personalized guidance on weight, a health condition, or everyday nutrition. Teens can book with a parent or guardian.</p></details><details class="rv group border-b border-jade-deep/30"><summary class="flex items-center justify-between gap-6 py-4 cursor-pointer list-none font-semibold text-lg hover:text-jade">What happens during the first consultation?<span class="pl grid place-items-center shrink-0 w-9 h-9 rounded-full bg-white text-jade-deep transition-transform duration-300"><span class="material-symbols-outlined ">add</span></span></summary><p class="ans pb-6 pr-12 text-jade-mute text-[17px]">It starts with a free 15-minute discovery call to see if we are a good fit. Your first full session reviews your history, symptoms, routine, and goals.</p></details><details class="rv group border-b border-jade-deep/30"><summary class="flex items-center justify-between gap-6 py-4 cursor-pointer list-none font-semibold text-lg hover:text-jade">Will I get a personalized diet plan?<span class="pl grid place-items-center shrink-0 w-9 h-9 rounded-full bg-white text-jade-deep transition-transform duration-300"><span class="material-symbols-outlined ">add</span></span></summary><p class="ans pb-6 pr-12 text-jade-mute text-[17px]">Yes. Every plan is built around your labs, food preferences, schedule, and kitchen. Never a template meal chart.</p></details><details class="rv group border-b border-jade-deep/30"><summary class="flex items-center justify-between gap-6 py-4 cursor-pointer list-none font-semibold text-lg hover:text-jade">Can I book a consultation for weight loss or weight gain?<span class="pl grid place-items-center shrink-0 w-9 h-9 rounded-full bg-white text-jade-deep transition-transform duration-300"><span class="material-symbols-outlined ">add</span></span></summary><p class="ans pb-6 pr-12 text-jade-mute text-[17px]">Yes, both. Plans cover fat loss, healthy weight gain, and lean muscle development.</p></details><details class="rv group border-b border-jade-deep/30"><summary class="flex items-center justify-between gap-6 py-4 cursor-pointer list-none font-semibold text-lg hover:text-jade">Can I consult for health conditions?<span class="pl grid place-items-center shrink-0 w-9 h-9 rounded-full bg-white text-jade-deep transition-transform duration-300"><span class="material-symbols-outlined ">add</span></span></summary><p class="ans pb-6 pr-12 text-jade-mute text-[17px]">Yes. PCOS/PCOD, thyroid, diabetes, cholesterol, fatty liver, IBS and more, alongside the care from your doctor.</p></details><details class="rv group border-b border-jade-deep/30"><summary class="flex items-center justify-between gap-6 py-4 cursor-pointer list-none font-semibold text-lg hover:text-jade">Do I need to share my medical reports?<span class="pl grid place-items-center shrink-0 w-9 h-9 rounded-full bg-white text-jade-deep transition-transform duration-300"><span class="material-symbols-outlined ">add</span></span></summary><p class="ans pb-6 pr-12 text-jade-mute text-[17px]">Recent labs make the plan more precise, but you can book without them and add them later.</p></details></div>
-</div></section>
-</main>
-<div class="bg-jade-tint" aria-hidden="true"><svg viewBox="0 0 1440 56" preserveAspectRatio="none" class="block w-full h-8 md:h-14"><path fill="#00874A" d="M0 28C240 0 480 0 720 28S1200 56 1440 28V56H0Z"/></svg></div>
-<footer class="relative overflow-hidden bg-jade text-white">
-  <div class="hidden lg:block pointer-events-none text-white/25" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 64" class="float absolute right-[3%] top-10 w-14" style="--r:10deg"><path d="M32 60V30M32 34C32 20 20 14 8 16C8 30 18 36 32 34ZM32 28C32 16 42 8 56 10C56 24 46 32 32 28Z"/></svg><svg fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 64" class="float absolute left-[2%] bottom-24 w-12" style="--r:-10deg"><circle cx="32" cy="32" r="28"/><circle cx="32" cy="32" r="21"/><path d="M32 11V53M11 32H53M17 17L47 47M47 17L17 47"/></svg></div>
-  <div class="max-w-[1200px] mx-auto px-6 lg:px-10 relative pt-8 lg:pt-12 pb-8">
-    <div class="grid lg:grid-cols-12 gap-8 items-end pb-9 lg:pb-10 border-b border-white/30">
-      <div class="rv lg:col-span-8"><h2 class="font-serif text-4xl lg:text-[2.75rem] leading-[1.08] text-balance">Ready to transform your health?</h2><p class="text-lg mt-4 max-w-xl">Schedule your initial assessment today and take the first step towards sustainable wellness.</p></div>
-      <div class="rv lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3"><a href="#book" class="lift inline-flex items-center justify-center gap-2 rounded-full bg-white text-jade-deep px-7 py-3.5 font-semibold hover:bg-jade-tint sm:flex-1"><span class="material-symbols-outlined ">calendar_today</span>Book consultation</a><a href="https://wa.me/1234567890" class="lift sm:flex-1 inline-flex items-center justify-center gap-2 rounded-full border border-white px-6 py-3 font-semibold hover:bg-white/10"><span class="material-symbols-outlined ">chat</span>Chat on WhatsApp</a></div>
-    </div>
-    <div class="grid grid-cols-2 lg:grid-cols-12 gap-x-6 gap-y-10 py-9 lg:py-10 text-[15px]">
-      <div class="col-span-2 lg:col-span-5"><p class="flex items-center gap-2.5 font-serif text-xl"><span class="grid place-items-center w-9 h-9 rounded-full bg-white text-jade"><span class="material-symbols-outlined !text-[19px]" style="font-variation-settings:'FILL' 1">eco</span></span>Pallavi Sharma, RDN</p><p class="mt-4 max-w-sm">Independent clinical nutrition practice for gut health, steady energy, and sustainable everyday eating.</p></div>
-      <div class="lg:col-span-2"><h3 class="font-serif text-lg mb-4 after:block after:w-8 after:h-0.5 after:bg-saffron after:mt-2">Explore</h3><ul class="space-y-3"><li><a href="#approach" class="hover:underline underline-offset-4">Approach</a></li><li><a href="#specialties" class="hover:underline underline-offset-4">Specialties</a></li><li><a href="#stories" class="hover:underline underline-offset-4">Success stories</a></li><li><a href="#faq" class="hover:underline underline-offset-4">FAQ</a></li></ul></div>
-      <div class="lg:col-span-2"><h3 class="font-serif text-lg mb-4 after:block after:w-8 after:h-0.5 after:bg-saffron after:mt-2">Services</h3><ul class="space-y-3"><li><a href="#services" class="hover:underline underline-offset-4">Weight management</a></li><li><a href="#services" class="hover:underline underline-offset-4">Therapeutic nutrition</a></li><li><a href="#services" class="hover:underline underline-offset-4">Preventive nutrition</a></li><li><a href="#meal-guide" class="hover:underline underline-offset-4">Free meal guide</a></li></ul></div>
-      <div class="col-span-2 sm:col-span-1 lg:col-span-3"><h3 class="font-serif text-lg mb-4 after:block after:w-8 after:h-0.5 after:bg-saffron after:mt-2">Consultations</h3><ul class="space-y-3"><li>1:1 virtual &amp; local visits</li><li>Mon&ndash;Fri, 9:00 AM&ndash;6:00 PM</li><li><a href="mailto:hello@pallavisharmanutrition.com" class="break-all underline underline-offset-4">hello@pallavisharmanutrition.com</a></li></ul></div>
-    </div>
-    <div class="flex flex-col sm:flex-row justify-between gap-3 pt-6 border-t border-white/30 text-sm"><span>&copy; 2026 Pallavi Sharma Nutrition. Evidence-led clinical dietetics.</span><span class="flex gap-6"><a href="#top" class="hover:underline underline-offset-4">Privacy policy</a><a href="#top" class="hover:underline underline-offset-4">Terms of care</a></span></div>
-  </div>
-</footer>
-<script>
-const b=menuBtn,m=menu,ic=menuIcon,nv=document.getElementById('nav'),sh=()=>{nv.toggleAttribute('data-s',scrollY>16)};
-const tg=o=>{m.classList.toggle('hidden',!o);b.setAttribute('aria-expanded',o);ic.textContent=o?'close':'menu'};
-b.onclick=()=>tg(m.classList.contains('hidden'));m.querySelectorAll('a').forEach(a=>a.onclick=()=>tg(false));
-addEventListener('scroll',sh,{passive:true});sh();
-const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
-document.querySelectorAll('.rv').forEach(el=>{el.style.setProperty('--d',Math.min([...el.parentNode.children].indexOf(el),5)*.08+'s');io.observe(el)});
-</script></body></html>
+
+  <script>
+    (function () {
+      // Navbar scroll shadow & responsive anchor offset
+      var navbar = document.getElementById('site-navbar');
+      function updateNavShadow() {
+        if (!navbar) return;
+        if (window.scrollY > 16) {
+          navbar.classList.add('is-scrolled');
+        } else {
+          navbar.classList.remove('is-scrolled');
+        }
+      }
+      function updateNavOffset() {
+        if (!navbar) return;
+        var rect = navbar.getBoundingClientRect();
+        var offset = Math.ceil(rect.bottom + 12);
+        document.documentElement.style.setProperty('--nav-offset', offset + 'px');
+      }
+      window.addEventListener('scroll', updateNavShadow, { passive: true });
+      window.addEventListener('resize', updateNavOffset, { passive: true });
+      if ('ResizeObserver' in window && navbar) {
+        new ResizeObserver(updateNavOffset).observe(navbar);
+      }
+      updateNavShadow();
+      updateNavOffset();
+
+      // Smooth in-page navigation respecting live sticky navbar offset
+      document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+        anchor.addEventListener('click', function (e) {
+          var href = anchor.getAttribute('href');
+          if (!href || href === '#') return;
+          var target = document.querySelector(href);
+          if (!target) return;
+          e.preventDefault();
+          updateNavOffset();
+          if (href === '#hero') {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          } else {
+            var style = window.getComputedStyle(target);
+            var marginTop = parseFloat(style.scrollMarginTop) || 92;
+            var targetY = Math.max(0, target.getBoundingClientRect().top + window.scrollY - marginTop);
+            window.scrollTo({ top: targetY, behavior: 'smooth' });
+          }
+          if (history.replaceState) {
+            history.replaceState(null, '', href);
+          }
+        });
+      });
+
+      // Mobile menu toggle
+      var menuToggle = document.getElementById('mobile-menu-toggle');
+      var menuPanel = document.getElementById('mobile-menu-panel');
+      var menuIcon = document.getElementById('mobile-menu-icon');
+      if (menuToggle && menuPanel && menuIcon) {
+        menuToggle.addEventListener('click', function () {
+          var isOpen = !menuPanel.hidden;
+          menuPanel.hidden = isOpen;
+          menuToggle.setAttribute('aria-expanded', String(!isOpen));
+          menuIcon.textContent = isOpen ? 'menu' : 'close';
+        });
+        var mobileLinks = menuPanel.querySelectorAll('.mobile-nav-link');
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            menuPanel.hidden = true;
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuIcon.textContent = 'menu';
+          });
+        });
+      }
+
+      // FAQ Accordion
+      var faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach(function (item) {
+        var trigger = item.querySelector('.faq-trigger');
+        if (!trigger) return;
+        trigger.addEventListener('click', function () {
+          var isOpen = item.getAttribute('data-open') === 'true';
+          faqItems.forEach(function (other) {
+            other.setAttribute('data-open', 'false');
+            var otherBtn = other.querySelector('.faq-trigger');
+            if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+            var otherIcon = other.querySelector('.faq-plus');
+            if (otherIcon) otherIcon.textContent = 'add';
+          });
+          if (!isOpen) {
+            item.setAttribute('data-open', 'true');
+            trigger.setAttribute('aria-expanded', 'true');
+            var icon = item.querySelector('.faq-plus');
+            if (icon) icon.textContent = 'remove';
+          }
+        });
+      });
+
+      // Meal guide form feedback
+      var guideForm = document.getElementById('meal-guide-form');
+      var guideConfirm = document.getElementById('meal-guide-confirmation');
+      if (guideForm && guideConfirm) {
+        guideForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          guideConfirm.hidden = false;
+        });
+      }
+
+      // Scroll reveal with IntersectionObserver
+      if ('IntersectionObserver' in window) {
+        var sections = document.querySelectorAll('.reveal-section');
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        sections.forEach(function (sec) { observer.observe(sec); });
+      }
+    })();
+  </script>
+
+
+</body></html>
